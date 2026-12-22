@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Morse</title>
+        <item>
+            <title>Morse 0.4.0-development.435</title>
+            <pubDate>Tue, 22 Dec 2026 23:23:00 +0000</pubDate>
+            <sparkle:version>435.2</sparkle:version>
+            <sparkle:shortVersionString>0.4.0-development.435</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:channel>development</sparkle:channel>
+            <enclosure url="https://github.com/minor-inventions/morse-releases/releases/download/v0.4.0-development.435/Morse.dmg" type="application/octet-stream" sparkle:edSignature="BtPyPwp5/B7AwHvHIpbi8WiLR0ghPDIUI8lTbkyiH2JMoEu8PpcP/O1RUbUZgWD1aY3IK7HxElblHLFWI634Aw==" length="93362942"></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: DXEJeVWInl89Og3mpXT6NsiOhOWkVpNfNZjBqPkTIEmnDeShVhZL5f944+hoKXda2yrY/8iHAB6pohxh6Xy7Aw==
+length: 1178
+-->
