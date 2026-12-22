@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Morse</title>
         <item>
-            <title>Morse 0.4.0-beta.414</title>
-            <pubDate>Tue, 22 Dec 2026 06:02:27 +0000</pubDate>
-            <sparkle:version>414.1</sparkle:version>
-            <sparkle:shortVersionString>0.4.0-beta.414</sparkle:shortVersionString>
+            <title>Morse 0.4.0-beta.415</title>
+            <pubDate>Tue, 22 Dec 2026 07:58:53 +0000</pubDate>
+            <sparkle:version>415.1</sparkle:version>
+            <sparkle:shortVersionString>0.4.0-beta.415</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:channel>beta</sparkle:channel>
-            <enclosure url="https://github.com/minor-inventions/morse-releases/releases/download/v0.4.0-beta.414/Morse.dmg" type="application/octet-stream" sparkle:edSignature="ykKYJWo8f/SW7/XZdWQEUKRcBPReTnrNYUeAPd2Tw204+bnqdEJHR2PYjOP7a0CsA1eOHaTyQgQRuUtuTeEABg==" length="92699075"></enclosure>
+            <enclosure url="https://github.com/minor-inventions/morse-releases/releases/download/v0.4.0-beta.415/Morse.dmg" type="application/octet-stream" sparkle:edSignature="O8Bht7JQUu9ntCF9dNNuTVacLP+UxjKbwI64n1C16wz9O9p6MBrg9OoqxF3iDkts6DFdOF8iYhTpnwFuauClBQ==" length="92713813"></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WP+PDmHmycFcbOdk8lyztQgBRfhPpqcefjNiS0oXinNAY5ijVDQwZekY4sTKFzRBOqsBKEusWTBdIXi+Oi6KCA==
+edSignature: iEA6ivrJft1lH5wqtJAfoC4MO24MlUhAlH0H1rLlNPKluScZkNtXGn9h2FFpfOUcChkPZ5wzSozW8DiLt0WYCQ==
 length: 1150
 -->
